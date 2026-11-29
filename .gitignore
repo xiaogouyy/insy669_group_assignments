@@ -2,3 +2,8 @@
 ~$*
 .ipynb_checkpoints/
 __pycache__/
+
+# Project data: raw Yelp download and large processed files stay local
+project/data/raw/
+project/data/processed/
+__MACOSX/

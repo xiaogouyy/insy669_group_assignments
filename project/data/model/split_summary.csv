@@ -1,0 +1,5 @@
+label,n_train,n_test,test_share,pos_train,pos_test,pos_rate_train,pos_rate_test,n_missing_to_predict
+romantic,3094,775,0.2,89,23,0.029,0.03,1108
+GoodForKids,3249,812,0.2,2422,606,0.745,0.746,916
+GoodForGroups,3322,834,0.201,2635,663,0.793,0.795,821
+LoudNoise,2889,725,0.201,330,83,0.114,0.114,1363
