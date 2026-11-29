@@ -1,0 +1,169 @@
+label,model,params,ngram_range,cv_macro_f1,cv_std,n_neighbors
+romantic,Naive Bayes,"{'clf__alpha': 0.01, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6351,0.0216,
+romantic,Naive Bayes,"{'clf__alpha': 0.01, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6497,0.0237,
+romantic,Naive Bayes,"{'clf__alpha': 0.03, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6329,0.0158,
+romantic,Naive Bayes,"{'clf__alpha': 0.03, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6184,0.0445,
+romantic,Naive Bayes,"{'clf__alpha': 0.1, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6512,0.0337,
+romantic,Naive Bayes,"{'clf__alpha': 0.1, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.4927,0.0002,
+romantic,Naive Bayes,"{'clf__alpha': 0.3, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.4925,0.0003,
+romantic,Naive Bayes,"{'clf__alpha': 0.3, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.4927,0.0002,
+romantic,Naive Bayes,"{'clf__alpha': 1.0, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.4927,0.0002,
+romantic,Naive Bayes,"{'clf__alpha': 1.0, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.4927,0.0002,
+romantic,Logistic Regression,"{'clf__C': 0.1, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6139,0.0105,
+romantic,Logistic Regression,"{'clf__C': 0.1, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6496,0.0143,
+romantic,Logistic Regression,"{'clf__C': 1, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6427,0.0139,
+romantic,Logistic Regression,"{'clf__C': 1, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6643,0.0219,
+romantic,Logistic Regression,"{'clf__C': 10, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6427,0.0232,
+romantic,Logistic Regression,"{'clf__C': 10, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6141,0.0424,
+romantic,Logistic Regression,"{'clf__C': 100, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.5646,0.0513,
+romantic,Logistic Regression,"{'clf__C': 100, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.5216,0.0381,
+romantic,KNN,"{'clf__n_neighbors': 1, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.5921,0.0274,1
+romantic,KNN,"{'clf__n_neighbors': 1, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6012,0.0466,1
+romantic,KNN,"{'clf__n_neighbors': 3, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.5786,0.0184,3
+romantic,KNN,"{'clf__n_neighbors': 3, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.5892,0.0217,3
+romantic,KNN,"{'clf__n_neighbors': 5, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.5694,0.0239,5
+romantic,KNN,"{'clf__n_neighbors': 5, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.5746,0.0211,5
+romantic,KNN,"{'clf__n_neighbors': 9, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.5465,0.0205,9
+romantic,KNN,"{'clf__n_neighbors': 9, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.5453,0.0118,9
+romantic,KNN,"{'clf__n_neighbors': 15, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.5117,0.0178,15
+romantic,KNN,"{'clf__n_neighbors': 15, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.5092,0.0094,15
+romantic,KNN,"{'clf__n_neighbors': 25, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.4712,0.0166,25
+romantic,KNN,"{'clf__n_neighbors': 25, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.4674,0.0091,25
+romantic,KNN,"{'clf__n_neighbors': 35, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.5272,0.0077,35
+romantic,KNN,"{'clf__n_neighbors': 35, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.5136,0.0043,35
+romantic,KNN,"{'clf__n_neighbors': 51, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.4897,0.0095,51
+romantic,KNN,"{'clf__n_neighbors': 51, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.476,0.006,51
+romantic,KNN,"{'clf__n_neighbors': 75, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.4911,0.0133,75
+romantic,KNN,"{'clf__n_neighbors': 75, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.4748,0.016,75
+romantic,KNN,"{'clf__n_neighbors': 101, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.4559,0.0157,101
+romantic,KNN,"{'clf__n_neighbors': 101, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.4381,0.0171,101
+romantic,KNN,"{'clf__n_neighbors': 151, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.4614,0.014,151
+romantic,KNN,"{'clf__n_neighbors': 151, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.4291,0.0172,151
+romantic,KNN,"{'clf__n_neighbors': 201, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.4335,0.0178,201
+romantic,KNN,"{'clf__n_neighbors': 201, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.3947,0.0217,201
+GoodForKids,Naive Bayes,"{'clf__alpha': 0.01, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.8055,0.0189,
+GoodForKids,Naive Bayes,"{'clf__alpha': 0.01, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.8129,0.02,
+GoodForKids,Naive Bayes,"{'clf__alpha': 0.03, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.8023,0.0176,
+GoodForKids,Naive Bayes,"{'clf__alpha': 0.03, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.8069,0.0184,
+GoodForKids,Naive Bayes,"{'clf__alpha': 0.1, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.8039,0.018,
+GoodForKids,Naive Bayes,"{'clf__alpha': 0.1, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.8154,0.021,
+GoodForKids,Naive Bayes,"{'clf__alpha': 0.3, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.8159,0.0132,
+GoodForKids,Naive Bayes,"{'clf__alpha': 0.3, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.7731,0.02,
+GoodForKids,Naive Bayes,"{'clf__alpha': 1.0, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6827,0.0146,
+GoodForKids,Naive Bayes,"{'clf__alpha': 1.0, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.4271,0.0002,
+GoodForKids,Logistic Regression,"{'clf__C': 0.1, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.7938,0.0136,
+GoodForKids,Logistic Regression,"{'clf__C': 0.1, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.8001,0.0178,
+GoodForKids,Logistic Regression,"{'clf__C': 1, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.815,0.0139,
+GoodForKids,Logistic Regression,"{'clf__C': 1, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.8161,0.0179,
+GoodForKids,Logistic Regression,"{'clf__C': 10, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.8251,0.0117,
+GoodForKids,Logistic Regression,"{'clf__C': 10, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.8351,0.0187,
+GoodForKids,Logistic Regression,"{'clf__C': 100, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.8246,0.009,
+GoodForKids,Logistic Regression,"{'clf__C': 100, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.8359,0.0149,
+GoodForKids,KNN,"{'clf__n_neighbors': 1, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.7631,0.0246,1
+GoodForKids,KNN,"{'clf__n_neighbors': 1, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.7668,0.0233,1
+GoodForKids,KNN,"{'clf__n_neighbors': 3, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.7353,0.0088,3
+GoodForKids,KNN,"{'clf__n_neighbors': 3, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.7377,0.0136,3
+GoodForKids,KNN,"{'clf__n_neighbors': 5, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.7844,0.0193,5
+GoodForKids,KNN,"{'clf__n_neighbors': 5, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.7902,0.0173,5
+GoodForKids,KNN,"{'clf__n_neighbors': 9, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.7873,0.009,9
+GoodForKids,KNN,"{'clf__n_neighbors': 9, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.7963,0.0176,9
+GoodForKids,KNN,"{'clf__n_neighbors': 15, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.7766,0.0058,15
+GoodForKids,KNN,"{'clf__n_neighbors': 15, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.7782,0.0081,15
+GoodForKids,KNN,"{'clf__n_neighbors': 25, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.7896,0.0113,25
+GoodForKids,KNN,"{'clf__n_neighbors': 25, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.7904,0.0129,25
+GoodForKids,KNN,"{'clf__n_neighbors': 35, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.7765,0.0086,35
+GoodForKids,KNN,"{'clf__n_neighbors': 35, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.7754,0.013,35
+GoodForKids,KNN,"{'clf__n_neighbors': 51, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.7764,0.0134,51
+GoodForKids,KNN,"{'clf__n_neighbors': 51, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.7689,0.0085,51
+GoodForKids,KNN,"{'clf__n_neighbors': 75, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.778,0.0106,75
+GoodForKids,KNN,"{'clf__n_neighbors': 75, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.7654,0.0136,75
+GoodForKids,KNN,"{'clf__n_neighbors': 101, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.7614,0.0107,101
+GoodForKids,KNN,"{'clf__n_neighbors': 101, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.7512,0.0141,101
+GoodForKids,KNN,"{'clf__n_neighbors': 151, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.7479,0.0134,151
+GoodForKids,KNN,"{'clf__n_neighbors': 151, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.7269,0.0145,151
+GoodForKids,KNN,"{'clf__n_neighbors': 201, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.7331,0.013,201
+GoodForKids,KNN,"{'clf__n_neighbors': 201, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.7042,0.0173,201
+GoodForGroups,Naive Bayes,"{'clf__alpha': 0.01, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6336,0.0279,
+GoodForGroups,Naive Bayes,"{'clf__alpha': 0.01, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6381,0.0193,
+GoodForGroups,Naive Bayes,"{'clf__alpha': 0.03, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6341,0.0293,
+GoodForGroups,Naive Bayes,"{'clf__alpha': 0.03, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.647,0.0254,
+GoodForGroups,Naive Bayes,"{'clf__alpha': 0.1, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.635,0.0287,
+GoodForGroups,Naive Bayes,"{'clf__alpha': 0.1, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.5498,0.0091,
+GoodForGroups,Naive Bayes,"{'clf__alpha': 0.3, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.568,0.0204,
+GoodForGroups,Naive Bayes,"{'clf__alpha': 0.3, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.4423,0.0002,
+GoodForGroups,Naive Bayes,"{'clf__alpha': 1.0, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.4423,0.0002,
+GoodForGroups,Naive Bayes,"{'clf__alpha': 1.0, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.4423,0.0002,
+GoodForGroups,Logistic Regression,"{'clf__C': 0.1, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6266,0.0201,
+GoodForGroups,Logistic Regression,"{'clf__C': 0.1, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6321,0.018,
+GoodForGroups,Logistic Regression,"{'clf__C': 1, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6747,0.0269,
+GoodForGroups,Logistic Regression,"{'clf__C': 1, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6739,0.0257,
+GoodForGroups,Logistic Regression,"{'clf__C': 10, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6723,0.0212,
+GoodForGroups,Logistic Regression,"{'clf__C': 10, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6429,0.0134,
+GoodForGroups,Logistic Regression,"{'clf__C': 100, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6641,0.0141,
+GoodForGroups,Logistic Regression,"{'clf__C': 100, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6122,0.0192,
+GoodForGroups,KNN,"{'clf__n_neighbors': 1, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6011,0.0299,1
+GoodForGroups,KNN,"{'clf__n_neighbors': 1, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6125,0.0188,1
+GoodForGroups,KNN,"{'clf__n_neighbors': 3, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.5856,0.0152,3
+GoodForGroups,KNN,"{'clf__n_neighbors': 3, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.5795,0.0221,3
+GoodForGroups,KNN,"{'clf__n_neighbors': 5, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6144,0.018,5
+GoodForGroups,KNN,"{'clf__n_neighbors': 5, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.611,0.018,5
+GoodForGroups,KNN,"{'clf__n_neighbors': 9, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.5782,0.0135,9
+GoodForGroups,KNN,"{'clf__n_neighbors': 9, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.5748,0.0122,9
+GoodForGroups,KNN,"{'clf__n_neighbors': 15, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6191,0.0208,15
+GoodForGroups,KNN,"{'clf__n_neighbors': 15, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6072,0.0274,15
+GoodForGroups,KNN,"{'clf__n_neighbors': 25, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6203,0.0231,25
+GoodForGroups,KNN,"{'clf__n_neighbors': 25, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6066,0.0252,25
+GoodForGroups,KNN,"{'clf__n_neighbors': 35, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6209,0.0262,35
+GoodForGroups,KNN,"{'clf__n_neighbors': 35, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.605,0.0281,35
+GoodForGroups,KNN,"{'clf__n_neighbors': 51, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6117,0.0253,51
+GoodForGroups,KNN,"{'clf__n_neighbors': 51, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.5912,0.0269,51
+GoodForGroups,KNN,"{'clf__n_neighbors': 75, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6146,0.0194,75
+GoodForGroups,KNN,"{'clf__n_neighbors': 75, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6033,0.0279,75
+GoodForGroups,KNN,"{'clf__n_neighbors': 101, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6157,0.0271,101
+GoodForGroups,KNN,"{'clf__n_neighbors': 101, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6002,0.0311,101
+GoodForGroups,KNN,"{'clf__n_neighbors': 151, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6226,0.0228,151
+GoodForGroups,KNN,"{'clf__n_neighbors': 151, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6153,0.0329,151
+GoodForGroups,KNN,"{'clf__n_neighbors': 201, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6256,0.0254,201
+GoodForGroups,KNN,"{'clf__n_neighbors': 201, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6132,0.0275,201
+LoudNoise,Naive Bayes,"{'clf__alpha': 0.01, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6393,0.0193,
+LoudNoise,Naive Bayes,"{'clf__alpha': 0.01, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6461,0.0257,
+LoudNoise,Naive Bayes,"{'clf__alpha': 0.03, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6431,0.0198,
+LoudNoise,Naive Bayes,"{'clf__alpha': 0.03, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6573,0.028,
+LoudNoise,Naive Bayes,"{'clf__alpha': 0.1, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6496,0.0163,
+LoudNoise,Naive Bayes,"{'clf__alpha': 0.1, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.543,0.0313,
+LoudNoise,Naive Bayes,"{'clf__alpha': 0.3, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6036,0.0308,
+LoudNoise,Naive Bayes,"{'clf__alpha': 0.3, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.4697,0.0,
+LoudNoise,Naive Bayes,"{'clf__alpha': 1.0, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.4697,0.0,
+LoudNoise,Naive Bayes,"{'clf__alpha': 1.0, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.4697,0.0,
+LoudNoise,Logistic Regression,"{'clf__C': 0.1, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.627,0.0246,
+LoudNoise,Logistic Regression,"{'clf__C': 0.1, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6564,0.0296,
+LoudNoise,Logistic Regression,"{'clf__C': 1, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6851,0.0327,
+LoudNoise,Logistic Regression,"{'clf__C': 1, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.679,0.0237,
+LoudNoise,Logistic Regression,"{'clf__C': 10, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.679,0.0315,
+LoudNoise,Logistic Regression,"{'clf__C': 10, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6589,0.0343,
+LoudNoise,Logistic Regression,"{'clf__C': 100, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6568,0.0438,
+LoudNoise,Logistic Regression,"{'clf__C': 100, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6312,0.0383,
+LoudNoise,KNN,"{'clf__n_neighbors': 1, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6066,0.0248,1
+LoudNoise,KNN,"{'clf__n_neighbors': 1, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6025,0.0254,1
+LoudNoise,KNN,"{'clf__n_neighbors': 3, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.5822,0.0184,3
+LoudNoise,KNN,"{'clf__n_neighbors': 3, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.5977,0.0123,3
+LoudNoise,KNN,"{'clf__n_neighbors': 5, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.5431,0.0096,5
+LoudNoise,KNN,"{'clf__n_neighbors': 5, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.5507,0.0127,5
+LoudNoise,KNN,"{'clf__n_neighbors': 9, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6139,0.0202,9
+LoudNoise,KNN,"{'clf__n_neighbors': 9, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.612,0.0175,9
+LoudNoise,KNN,"{'clf__n_neighbors': 15, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.5611,0.0166,15
+LoudNoise,KNN,"{'clf__n_neighbors': 15, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.5499,0.0138,15
+LoudNoise,KNN,"{'clf__n_neighbors': 25, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.5719,0.0237,25
+LoudNoise,KNN,"{'clf__n_neighbors': 25, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.5609,0.0268,25
+LoudNoise,KNN,"{'clf__n_neighbors': 35, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.5722,0.0244,35
+LoudNoise,KNN,"{'clf__n_neighbors': 35, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.5608,0.0292,35
+LoudNoise,KNN,"{'clf__n_neighbors': 51, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.5979,0.029,51
+LoudNoise,KNN,"{'clf__n_neighbors': 51, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.579,0.0267,51
+LoudNoise,KNN,"{'clf__n_neighbors': 75, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6066,0.0275,75
+LoudNoise,KNN,"{'clf__n_neighbors': 75, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.601,0.0226,75
+LoudNoise,KNN,"{'clf__n_neighbors': 101, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6207,0.0372,101
+LoudNoise,KNN,"{'clf__n_neighbors': 101, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6014,0.0222,101
+LoudNoise,KNN,"{'clf__n_neighbors': 151, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.6321,0.024,151
+LoudNoise,KNN,"{'clf__n_neighbors': 151, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6112,0.0323,151
+LoudNoise,KNN,"{'clf__n_neighbors': 201, 'tfidf__ngram_range': (1, 1)}","(1, 1)",0.623,0.0257,201
+LoudNoise,KNN,"{'clf__n_neighbors': 201, 'tfidf__ngram_range': (1, 2)}","(1, 2)",0.6018,0.0327,201

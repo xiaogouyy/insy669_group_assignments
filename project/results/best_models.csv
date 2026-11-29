@@ -1,0 +1,5 @@
+label,model,best_params,cv_macro_f1,cv_std,test_macro_f1,test_f1_pos,test_precision_pos,test_recall_pos,test_accuracy,test_pred_pos_rate,baseline_test_macro_f1
+romantic,Logistic Regression,"{'C': 1, 'ngram_range': (1, 2)}",0.6643,0.0219,0.6212,0.2712,0.2222,0.3478,0.9445,0.0465,0.4925
+GoodForKids,Logistic Regression,"{'C': 100, 'ngram_range': (1, 2)}",0.8359,0.0149,0.8315,0.9201,0.9005,0.9406,0.8781,0.7796,0.4274
+GoodForGroups,Logistic Regression,"{'C': 1, 'ngram_range': (1, 1)}",0.6747,0.0269,0.6438,0.804,0.8901,0.733,0.7158,0.6547,0.4429
+LoudNoise,Logistic Regression,"{'C': 1, 'ngram_range': (1, 1)}",0.6851,0.0327,0.6806,0.4444,0.3962,0.506,0.8552,0.1462,0.4696
