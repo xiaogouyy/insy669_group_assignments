@@ -1,0 +1,16 @@
+query_id,query_type,query,baseline_occasions,relevance_criteria
+Q01,occasion_only,Where should I go for a romantic date night in Philadelphia?,Date night,Reviews or a verified attribute indicate a romantic atmosphere suitable for a date.
+Q02,occasion_only,What are some kid-friendly restaurants for a family dinner in Philadelphia?,Family dinner,Reviews or a verified attribute indicate the restaurant welcomes families with children.
+Q03,occasion_only,Where can I go for dinner with a large group in Philadelphia?,Group dinner,Reviews or a verified attribute indicate the restaurant can accommodate large dining groups.
+Q04,occasion_only,Can you recommend a loud restaurant in Philadelphia where a noisy atmosphere is part of the experience?,Loud venue,Reviews or a verified attribute describe the dining room as loud or noisy.
+Q05,occasion_only,Where can I take a big group that includes kids for dinner in Philadelphia?,Family dinner|Group dinner,Evidence supports both suitability for children and the ability to accommodate large groups.
+Q06,free_text,Where can I get good handmade pasta in Philadelphia?,,Reviews positively mention handmade or house-made pasta.
+Q07,free_text,Which Philadelphia restaurants have crispy fried chicken that reviewers really liked?,,Reviews positively describe the fried chicken and specifically mention its crispiness.
+Q08,free_text,Where can I grab lunch in Philadelphia if I only have a short break?,,Reviews describe quick service or short waits during lunch.
+Q09,free_text,Which Philadelphia restaurants have patient staff who are helpful with food allergy questions?,,Reviews describe staff responding helpfully and patiently to food allergy questions.
+Q10,free_text,Where can I get a filling dinner in Philadelphia without spending much?,,Reviews describe affordable dinner prices and substantial portions.
+Q11,free_text,Can you recommend a Philadelphia brunch spot with reasonably priced meals and good pancakes?,,Reviews support both reasonable brunch prices and positively describe the pancakes.
+Q12,free_text,Where can we go for a quiet date night with good pasta in Philadelphia?,Date night,Evidence supports a romantic atmosphere and reviews describe low noise and good pasta.
+Q13,free_text,Where can I take my kids in Philadelphia if we need high chairs and a kids’ menu?,Family dinner,Evidence confirms both high chairs and a kids’ menu.
+Q14,free_text,"Where in Philadelphia can a large group get dinner, with vegetarian options for some of us?",Group dinner,Evidence supports large group dining and confirms vegetarian dinner options.
+Q15,free_text,Which Philadelphia restaurants serve spicy dumplings that reviewers recommend?,,Reviews positively describe a dumpling dish and explicitly mention it being spicy.
