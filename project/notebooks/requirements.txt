@@ -1,0 +1,5 @@
+sentence-transformers==5.1.2
+transformers==4.57.3
+faiss-cpu==1.13.0
+pandas>=2.2,<3
+numpy>=1.25,<3
