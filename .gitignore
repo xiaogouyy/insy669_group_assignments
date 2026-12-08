@@ -7,3 +7,10 @@ __pycache__/
 project/data/raw/
 project/data/processed/
 __MACOSX/
+
+# Chatbot: review excerpts, embeddings and API keys stay local
+project/notebooks/rag/
+.env
+
+# Editor settings stay local
+.vscode/
