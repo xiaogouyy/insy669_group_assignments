@@ -1,0 +1,5 @@
+label,threshold,true_pos_rate_train,cv_macro_f1_at_0.5,cv_macro_f1_at_threshold,test_macro_f1_at_0.5,test_precision_pos_at_0.5,test_recall_pos_at_0.5,test_pred_pos_rate_at_0.5,test_macro_f1_at_threshold,test_precision_pos_at_threshold,test_recall_pos_at_threshold,test_pred_pos_rate_at_threshold
+romantic,0.52,0.0288,0.6644,0.6656,0.6212,0.2222,0.3478,0.0465,0.6239,0.2286,0.3478,0.0452
+GoodForKids,0.47,0.7455,0.8362,0.8376,0.8315,0.9005,0.9406,0.7796,0.8289,0.8978,0.9422,0.7833
+GoodForGroups,0.46,0.7932,0.6746,0.6831,0.6438,0.8901,0.733,0.6547,0.6678,0.881,0.8039,0.7254
+LoudNoise,0.53,0.1142,0.6844,0.6844,0.6806,0.3962,0.506,0.1462,0.6783,0.413,0.4578,0.1269

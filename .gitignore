@@ -6,6 +6,13 @@ __pycache__/
 # Project data: raw Yelp download and large processed files stay local
 project/data/raw/
 project/data/processed/
+Yelp JSON/
+*.tar
+
+# Tagged review chunks: chunks.csv (< 100 MB) is tracked; the sample, embeddings and indexes stay local
+project/data/chunks/chunks_sample_500.csv
+project/data/chunks/retrieval_index/
+project/data/chunks/models/
 __MACOSX/
 
 # Generated RAG reviews, embeddings, indexes and local retrieval outputs

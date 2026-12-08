@@ -18,6 +18,19 @@ class RestaurantRetriever:
             self.chunks_path,
             dtype={"chunk_id": str, "business_id": str, "name": str, "tags": str},
         ).reset_index(drop=True)
+        # Tagged_review_chunks.ipynb writes only chunk_id, business_id and text to stay under 100 MB;
+        # restaurant name, average stars and tags come from restaurant_tags.csv in the same folder.
+        tags_file = self.chunks_path.parent / "restaurant_tags.csv"
+        if "name" not in self.chunks.columns and tags_file.is_file():
+            restaurants = pd.read_csv(tags_file, dtype={"business_id": str, "name": str, "tags": str})
+            restaurants = restaurants[["business_id", "name", "stars", "tags"]].rename(
+                columns={"stars": "restaurant_stars"})
+            self.chunks = self.chunks.merge(restaurants, on="business_id", how="left", validate="many_to_one")
+        if "stars" not in self.chunks.columns:
+            self.chunks["stars"] = np.nan   # review star ratings are not stored in the 3-column file
+        if "review_text" not in self.chunks.columns:
+            parts = self.chunks["text"].str.split(". Review: ", n=1, regex=False)
+            self.chunks["review_text"] = parts.str[1].fillna(self.chunks["text"])
         required = {"chunk_id", "business_id", "name", "stars", "tags", "text"}
         if not required.issubset(self.chunks.columns):
             raise ValueError(f"Missing columns: {sorted(required - set(self.chunks.columns))}")
@@ -29,8 +42,6 @@ class RestaurantRetriever:
             raise ValueError("chunk_id must be unique.")
         if self.chunks["text"].str.strip().eq("").any():
             raise ValueError("A review is empty.")
-        if self.chunks.groupby("business_id").size().max() > 50:
-            raise ValueError("Expected at most 50 reviews per restaurant.")
         self.chunks["tags"] = self.chunks["tags"].fillna("")
         self.restaurant_positions = self.chunks.groupby("business_id", sort=False).indices
         self.cache_dir = Path(cache_dir or self.chunks_path.parent / "retrieval_index")
@@ -50,7 +61,7 @@ class RestaurantRetriever:
             "source_sha256": fingerprint,
             "rows": len(self.chunks),
             "model": MODEL_NAME,
-            "input": "Tags: <readable tags>. Review: <raw review>",
+            "input": "text column as built by Tagged_review_chunks.ipynb: Restaurant: <name>. Tags: <tags>. Review: <raw review>",
             "normalize_embeddings": True,
             "max_sequence_length": self.model.max_seq_length,
         }
@@ -62,8 +73,7 @@ class RestaurantRetriever:
             self.index = faiss.IndexFlatIP(self.model.get_sentence_embedding_dimension())
             for start in range(0, len(self.chunks), 2048):
                 batch = self.chunks.iloc[start:start + 2048]
-                readable_tags = batch["tags"].str.replace("_", " ").str.replace(";", ", ")
-                texts = ("Tags: " + readable_tags + ". Review: " + batch["text"]).tolist()
+                texts = batch["text"].tolist()   # already "Restaurant: ... Tags: ... Review: ..."
                 vectors = self.model.encode(
                     texts, batch_size=64, normalize_embeddings=True,
                     convert_to_numpy=True, show_progress_bar=False,
@@ -115,6 +125,7 @@ class RestaurantRetriever:
                     {
                         "chunk_id": row.chunk_id,
                         "text": row.text,
+                        "review_text": getattr(row, "review_text", row.text),
                         "stars": float(row.stars) if pd.notna(row.stars) else None,
                         "score": float(row.similarity),
                     }
@@ -130,7 +141,7 @@ _default_retriever = None
 def retrieve(query):
     global _default_retriever
     if _default_retriever is None:
-        data_dir = Path(__file__).resolve().parent / "rag"
+        data_dir = Path(__file__).resolve().parent.parent / "data" / "chunks"
         _default_retriever = RestaurantRetriever(
             data_dir / "chunks.csv", model_cache=data_dir / "models"
         )
