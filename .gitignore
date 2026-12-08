@@ -7,3 +7,6 @@ __pycache__/
 project/data/raw/
 project/data/processed/
 __MACOSX/
+
+# Generated RAG reviews, indexes, and local retrieval outputs
+project/notebooks/rag/
