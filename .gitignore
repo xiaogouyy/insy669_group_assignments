@@ -8,8 +8,10 @@ project/data/raw/
 project/data/processed/
 __MACOSX/
 
-# Chatbot: review excerpts, embeddings and API keys stay local
+# Generated RAG reviews, embeddings, indexes and local retrieval outputs
 project/notebooks/rag/
+
+# API keys stay local
 .env
 
 # Editor settings stay local
