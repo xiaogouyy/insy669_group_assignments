@@ -1,0 +1,5 @@
+,Old occasion ranking,RAG chatbot
+All 15 questions,0.44,0.8
+5 occasion-only,1.0,0.96
+10 free-text,0.16,0.72
+8 the old tool can answer,0.825,0.825

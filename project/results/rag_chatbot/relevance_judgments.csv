@@ -1,0 +1,116 @@
+tool,query_id,rank,business_id,name,relevant,evidence
+RAG chatbot,Q01,1,oZzN706lKoL4faaTK739xA,Restaurant Ambra,1,Yelp Ambience romantic=True
+RAG chatbot,Q01,2,jCKjT0w6BnPxNSZO9Q2uuw,M Restaurant,1,Yelp Ambience romantic=True
+RAG chatbot,Q01,3,fdfMYT67xUYY2IqCEnIS2A,Chicks Cafe & Wine Bar Inc,1,Yelp Ambience romantic=True
+RAG chatbot,Q01,4,v45E6gg6MrAziTepkiWByA,Harper's Garden,1,Yelp Ambience romantic=True
+RAG chatbot,Q01,5,dChRGpit9fM_kZK5pafNyA,The Love,1,Yelp Ambience romantic=True
+RAG chatbot,Q02,1,q9tRbDIim_Blb7DmAo6Gow,The Dinner House,1,Yelp GoodForKids=True
+RAG chatbot,Q02,2,3f-acmwXPLnVd2UKfnk1xg,For Pete's Sake,1,Yelp GoodForKids=True
+RAG chatbot,Q02,3,LaqJHvI5NCKYAFvh_G88_Q,EAT Café,1,Yelp GoodForKids=True
+RAG chatbot,Q02,4,BkzPB-keyU1Ri1Fd8YuiAw,Happy Joy Family Restaurant,1,Yelp GoodForKids=True
+RAG chatbot,Q02,5,xC9O7QDsx3o8oTENWVFMvg,New Quality Restaurant,1,Yelp GoodForKids=True
+RAG chatbot,Q03,1,oXjSx3T9NeWRKMDBFt1ZZQ,The Latest Dish,1,Yelp GoodForGroups=True
+RAG chatbot,Q03,2,ExRxjqOGmkWjArvM_qBORw,The Wayward,1,Yelp GoodForGroups=True
+RAG chatbot,Q03,3,WFbbnkAeA9MLZ8_e-OJ6bQ,A's Place,1,Yelp GoodForGroups=True
+RAG chatbot,Q03,4,qjIN4UbE96Cq6JKwLIQ9VQ,Saloon Restaurant,1,Yelp GoodForGroups=True
+RAG chatbot,Q03,5,jCKjT0w6BnPxNSZO9Q2uuw,M Restaurant,1,Yelp GoodForGroups=True
+RAG chatbot,Q04,1,4c2g3f516yTu4mZLbYqsmQ,Passage Restaurant,1,Yelp NoiseLevel=very_loud
+RAG chatbot,Q04,2,vtSisxaozZ7HWpBl_W7VaQ,Time,1,Yelp NoiseLevel=loud
+RAG chatbot,Q04,3,BzQiDngZIG0MfbjJFg-yUQ,The Post,0,No noise attribute; the only review on noise says it is hardly ever too loud
+RAG chatbot,Q04,4,ZZeW-9eJ-QjB2dpA1WKleg,Clock Bar,1,Yelp NoiseLevel=loud
+RAG chatbot,Q04,5,4Env6uGYxMhXFKPfcuzUuQ,LOVE Grille,1,Yelp NoiseLevel=loud
+RAG chatbot,Q05,1,BkzPB-keyU1Ri1Fd8YuiAw,Happy Joy Family Restaurant,1,Yelp GoodForKids=True and GoodForGroups=True
+RAG chatbot,Q05,2,q9tRbDIim_Blb7DmAo6Gow,The Dinner House,1,Yelp GoodForKids=True and GoodForGroups=True
+RAG chatbot,Q05,3,gKHxy8chDJCZb-Y12h229w,Paradise Diner,1,Yelp GoodForKids=True and GoodForGroups=True
+RAG chatbot,Q05,4,xC9O7QDsx3o8oTENWVFMvg,New Quality Restaurant,1,Yelp GoodForKids=True and GoodForGroups=True
+RAG chatbot,Q05,5,s6Nb9L-4r9MkLPy07ajIeg,New Town Restaurant,1,Yelp GoodForKids=True and GoodForGroups=True
+RAG chatbot,Q06,1,BIxkykL8meGkcNszRNWSyA,Talluto's Authentic Italian Food,1,Reviews praise its fresh homemade pasta
+RAG chatbot,Q06,2,wMSpjI-SmWlhdOyU4vOs7g,Superior Pasta Company,1,"Review: everything is made fresh, in house; pasta always fresh"
+RAG chatbot,Q06,3,od_hjW02Xy-TAhtUdupBsA,Farina pasta and Noodle,1,Review: 100% handmade pasta
+RAG chatbot,Q06,4,p1PQZFieSwQVd3PPtuaL8A,Core De Roma,1,Review: excellent home-made pasta
+RAG chatbot,Q06,5,NaoRbCbuCwVjbmmV5ZzXiA,Matteo Italian Food Products,1,Review: homemade fresh raviolis
+RAG chatbot,Q07,1,hGb-yA-llJ7hnw9NyzE52A,Crunchik'n,1,Review: fried chicken with a crunchy exterior
+RAG chatbot,Q07,2,b1pdnbYvBdtTxJOOom5WmA,Andy's Chicken,1,Review: moist and crispy
+RAG chatbot,Q07,3,GWqPmrWu0kXB_-gB1H-j6A,Love & Honey Fried Chicken,1,Review: crunchy well-seasoned crust
+RAG chatbot,Q07,4,Ub_6YsWqb90lfT6k1kRbwA,TKK Fried Chicken,1,"Review: crunchy skin, juicy inside"
+RAG chatbot,Q07,5,wTCA2ZJsssbOCjG0h0ZiGg,Redcrest Fried Chicken,1,Review: perfectly crispy and juicy
+RAG chatbot,Q08,1,8ohaL9a02bWZDxOxfZCTxw,Four Seasons Food Court,1,Review: at lunch time got in and out fairly quickly
+RAG chatbot,Q08,2,EHI7zAt0wuI6mVuoXnrBRw,Oxford Restaurant Breakfast and Lunch,1,"Review: quick, efficient service"
+RAG chatbot,Q08,3,zLRRim8tu00cvU7QjAJAmQ,Convenient Food Mart,1,Review: always quick (deli sandwiches)
+RAG chatbot,Q08,4,GCPecqD-FJis5SxrqKwSZw,Bill's Breakfast & Lunch,1,Review: order ready fast even when busy
+RAG chatbot,Q08,5,xrUtLEFyxzfjflTC2nqLXQ,Good Day Eatery,1,"Review: fast, quick service"
+RAG chatbot,Q09,1,csfMjRRfr-sku6L6bhEf_A,Local Tavern,0,"Gluten-free options mentioned, but no review of staff helping with allergy questions"
+RAG chatbot,Q09,2,Emrw1nbhx9i3_y05V3Y70w,Cosi,0,No allergy evidence
+RAG chatbot,Q09,3,PKrOUk8IXuiRWN-z6uR_xw,Village Bar and Kitchen,1,Review: staff extremely helpful navigating the menu given serious allergies
+RAG chatbot,Q09,4,2-tG52f0k7V1Vin-4GWn6g,Her Place,0,Only vegetarian accommodation; no allergy evidence
+RAG chatbot,Q09,5,wjJ4QBThuRUAz3m5-Wqxkg,Ambassador,0,No allergy evidence
+RAG chatbot,Q10,1,lQTdARrqdKMAcDp1PWpQ9A,The Original Turkey,1,"Reviews: huge portions, reasonable prices"
+RAG chatbot,Q10,2,p_jAxXl-PBzfOjuMmig55g,Pita Chip,1,Reviews: huge portions for about $7-10
+RAG chatbot,Q10,3,PIaV4xeLf2jg-vfPYrGR3w,Sandy's,1,Reviews: cheap and filling
+RAG chatbot,Q10,4,m-mAb_m76Esgu3rlSkGMuQ,Waffles & Wedges,0,Reviews say portions are small
+RAG chatbot,Q10,5,aPI5KpboojbTqLEMH_oY7w,Little Delicious,1,"Reviews: big portions, cheap prices"
+RAG chatbot,Q11,1,EHI7zAt0wuI6mVuoXnrBRw,Oxford Restaurant Breakfast and Lunch,1,Reviews: fluffy pancakes; reasonable prices
+RAG chatbot,Q11,2,yhMpYBlu_yimn9sT-cIayA,Fitz and Starts,0,No pancake mentions; prices described as not reasonable
+RAG chatbot,Q11,3,sQhh7JCGpqNgf0hHWc4m8g,On Point Bistro,1,Reviews: corn pancakes a favourite; manageable prices
+RAG chatbot,Q11,4,QJOC6Uz-RCpzPB6aMjtP9Q,The Tasty Toast,1,Review: pancakes delicious and prices good
+RAG chatbot,Q11,5,Y7asEgUrJc3W9vD7wxEnQg,Rhythm and Brunch,1,Reviews: loved the pancakes; reasonably priced
+RAG chatbot,Q12,1,L4kfcADLCU4T33i7Z0CkuA,Bistro Romano,1,Romantic=True; reviews: romantic and quiet; gnocchi praised
+RAG chatbot,Q12,2,t5RIuLUvE5fxr0TaRWxeQg,Il Tartufo,1,Romantic=True; NoiseLevel=quiet; pasta delicious
+RAG chatbot,Q12,3,JtDZvV3HddxFnNdrwrWh7g,Ristorante Aroma,0,"Romantic, but reviews say it is very loud when full"
+RAG chatbot,Q12,4,erz6oUEJdx787WyOlxMARw,Dante & Luigi's,1,Romantic=True; reviews: quiet enough for conversation; ravioli praised
+RAG chatbot,Q12,5,8JcdN89xv4AqAVRSDLLUHw,D'Angelo's Ristorante Italiano,0,Reviews complain about noise and loud music; pasta described as bland or overcooked
+RAG chatbot,Q13,1,aPNXGTDkf-4bjhyMBQxqpQ,Craft Hall,1,Reviews: 20+ high chairs; has a kids menu
+RAG chatbot,Q13,2,m-EmxI6FmscRNfyA85layA,The Little Treehouse,0,No evidence of high chairs or a kids menu
+RAG chatbot,Q13,3,VSWk9Jz35zD7tyzaV0GV1Q,Dew Inn,0,No evidence of high chairs or a kids menu
+RAG chatbot,Q13,4,OAWa1WML2V1ZLJGD6V3nBQ,Middle Child,0,Only one high chair; no kids menu evidence
+RAG chatbot,Q13,5,h_NMnqT_HGZbJr2d8nDJEw,Potbelly Sandwich Works,0,No evidence of high chairs or a kids menu
+RAG chatbot,Q14,1,oXjSx3T9NeWRKMDBFt1ZZQ,The Latest Dish,1,GoodForGroups=True; many vegetarian dinners
+RAG chatbot,Q14,2,Y5S_AUSW8EjswVf9JAi-0w,Horizons,1,Reviews: group of 8; vegetarian restaurant
+RAG chatbot,Q14,3,LY6OCkHEwfZtdOoQawNkWg,Samosa Vegetarian,1,GoodForGroups=True; vegetarian restaurant
+RAG chatbot,Q14,4,q4AxwoWQs6rk2nkWJuYZIA,Triangle Tavern,1,GoodForGroups=True; vegan options praised
+RAG chatbot,Q14,5,Oyfuul717X4T5A77S-ASBg,Kingdom of Vegetarians Restaurant,1,GoodForGroups=True; vegetarian restaurant
+RAG chatbot,Q15,1,bSehfDoKVeCXIcwcFwX38w,Dumpling House,1,Spicy seafood dumplings described as pretty decent (borderline)
+RAG chatbot,Q15,2,HVz5AY2hpuSi4UKcw6hJYQ,Shanghai Dimsum,1,Spicy wontons in chili oil tasted wonderful
+RAG chatbot,Q15,3,o_6YLXkEWeLZputXJ--QYA,Humpty's Dumplings,0,Buffalo dumpling called spicy but not recommended (needed more hot sauce)
+RAG chatbot,Q15,4,fU_PgV2qca4dEo2ZPmivPA,Dump-N-Roll,0,No spicy dumpling praised
+RAG chatbot,Q15,5,v4GEm31U0iNmz7VrJiYirA,Szechuan Tasty House,1,Review: favourite dish is their spicy dumplings
+Old occasion ranking,Q01,1,oZzN706lKoL4faaTK739xA,Restaurant Ambra,1,Yelp Ambience romantic=True
+Old occasion ranking,Q01,2,-lVEVi3vtQ8_L9kKT0bBwQ,Le Chéri,1,Yelp Ambience romantic=True
+Old occasion ranking,Q01,3,vpNJJNVgVmf2u1lfdFh81w,Matyson,1,Yelp Ambience romantic=True
+Old occasion ranking,Q01,4,L4kfcADLCU4T33i7Z0CkuA,Bistro Romano,1,Yelp Ambience romantic=True
+Old occasion ranking,Q01,5,R9kExKCPOnCD8vVY_7Edlg,The Pickled Heron,1,Yelp Ambience romantic=True
+Old occasion ranking,Q02,1,Mz0i5rnXaUQd1dJ5_OfOKQ,Bubbakoos Burritos,1,No Yelp attribute; reviews mention the children's quesadilla and family visits
+Old occasion ranking,Q02,2,EHI7zAt0wuI6mVuoXnrBRw,Oxford Restaurant Breakfast and Lunch,1,Yelp GoodForKids=True
+Old occasion ranking,Q02,3,NBlB85ch_WCxYJ4fPWHxJA,MexiCali,1,Yelp GoodForKids=True
+Old occasion ranking,Q02,4,gKzFir7-U5_sgvCymGPGYw,Frank's Pizza,1,Yelp GoodForKids=True
+Old occasion ranking,Q02,5,WOOcxuvrZVBIi42xIY1EzA,Mt Airy Breakfast & Lunch,1,Yelp GoodForKids=True
+Old occasion ranking,Q03,1,GROg6x3Lf-Tp3TgiTtYsoA,Dave & Buster's,1,Yelp GoodForGroups=True
+Old occasion ranking,Q03,2,HS5CfzQ_gOJHgqwtv9rvNQ,Ladder 15,1,Yelp GoodForGroups=True
+Old occasion ranking,Q03,3,e4iAF4nM2I5CUulBm4OrSQ,Bernie's Restaurant & Bar - University City,1,Yelp GoodForGroups=True
+Old occasion ranking,Q03,4,mfBbcBaOo7KZsJ5JZBSeZg,Hops Brewerytown,1,Yelp GoodForGroups=True
+Old occasion ranking,Q03,5,y3LlrItb8nrzMYYiqQee3g,Ashburner Inn,1,Yelp GoodForGroups=True
+Old occasion ranking,Q04,1,4zEqYybRD1FQssLGaJnNZA,The Blockley,1,Yelp NoiseLevel=very_loud
+Old occasion ranking,Q04,2,NV8fdSx1BHtwP1mC2eedSQ,B-Side Complex,1,"Yelp NoiseLevel=average, but several reviews describe very loud music"
+Old occasion ranking,Q04,3,m5ne44a3Vu7-zILKGxc4SQ,Mad River Manayunk,1,Yelp NoiseLevel=very_loud
+Old occasion ranking,Q04,4,XLLy-geeVwPF-awhMG8kGQ,Mad River,1,Yelp NoiseLevel=very_loud
+Old occasion ranking,Q04,5,OiE-MRsu_E5O54crdNGZ1g,Voltage Lounge,1,Yelp NoiseLevel=loud
+Old occasion ranking,Q05,1,GROg6x3Lf-Tp3TgiTtYsoA,Dave & Buster's,1,Yelp GoodForKids=True and GoodForGroups=True
+Old occasion ranking,Q05,2,fG6Wg3yrjY5Wm7UL00y3fw,Applebee's Grill + Bar,1,Yelp GoodForKids=True and GoodForGroups=True
+Old occasion ranking,Q05,3,V8we7-uCa-SouadZmZ9Ieg,The Cheesecake Factory,1,Yelp GoodForKids=True and GoodForGroups=True
+Old occasion ranking,Q05,4,Tz10h4z2J6j2V9gD2fgGKA,La Casa Di Lucias,1,Yelp GoodForKids=True and GoodForGroups=True
+Old occasion ranking,Q05,5,4Do_B7sfhfsn4TQV1h0psg,Canton 11,1,Yelp GoodForKids=True and GoodForGroups=True
+Old occasion ranking,Q12,1,oZzN706lKoL4faaTK739xA,Restaurant Ambra,1,Romantic=True; NoiseLevel=quiet; pasta praised
+Old occasion ranking,Q12,2,-lVEVi3vtQ8_L9kKT0bBwQ,Le Chéri,1,"Romantic=True; reviews: very quiet, conversation at normal volume; pasta and ravioli praised"
+Old occasion ranking,Q12,3,vpNJJNVgVmf2u1lfdFh81w,Matyson,1,Romantic=True; reviews: perfect for a quiet dinner; house-made gnocchi praised
+Old occasion ranking,Q12,4,L4kfcADLCU4T33i7Z0CkuA,Bistro Romano,1,Romantic=True; reviews: romantic and quiet; gnocchi praised
+Old occasion ranking,Q12,5,R9kExKCPOnCD8vVY_7Edlg,The Pickled Heron,1,Romantic=True; reviews: very quiet; pasta and gnocchi praised
+Old occasion ranking,Q13,1,Mz0i5rnXaUQd1dJ5_OfOKQ,Bubbakoos Burritos,0,No evidence of high chairs or a kids menu
+Old occasion ranking,Q13,2,EHI7zAt0wuI6mVuoXnrBRw,Oxford Restaurant Breakfast and Lunch,0,No evidence of high chairs or a kids menu
+Old occasion ranking,Q13,3,NBlB85ch_WCxYJ4fPWHxJA,MexiCali,0,No evidence of high chairs or a kids menu
+Old occasion ranking,Q13,4,gKzFir7-U5_sgvCymGPGYw,Frank's Pizza,0,No evidence of high chairs or a kids menu
+Old occasion ranking,Q13,5,WOOcxuvrZVBIi42xIY1EzA,Mt Airy Breakfast & Lunch,0,No evidence of high chairs or a kids menu
+Old occasion ranking,Q14,1,GROg6x3Lf-Tp3TgiTtYsoA,Dave & Buster's,0,"GoodForGroups=True, but no vegetarian option in reviews"
+Old occasion ranking,Q14,2,HS5CfzQ_gOJHgqwtv9rvNQ,Ladder 15,1,GoodForGroups=True; review: vegetarians have things to choose from
+Old occasion ranking,Q14,3,e4iAF4nM2I5CUulBm4OrSQ,Bernie's Restaurant & Bar - University City,1,GoodForGroups=True; vegetarian banh mi
+Old occasion ranking,Q14,4,mfBbcBaOo7KZsJ5JZBSeZg,Hops Brewerytown,1,GoodForGroups=True; veggie tacos on the menu (borderline)
+Old occasion ranking,Q14,5,y3LlrItb8nrzMYYiqQee3g,Ashburner Inn,0,"GoodForGroups=True, but only vegetable sides"

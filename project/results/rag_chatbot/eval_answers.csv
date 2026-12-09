@@ -1,0 +1,235 @@
+query_id,query_type,query,parsed_by,search_query,cuisines,occasions,price_levels,filters_used,filters_dropped,answer,quotes,quotes_found
+Q01,occasion_only,Where should I go for a romantic date night in Philadelphia?,Gemini,"A romantic and intimate atmosphere perfect for a date night, featuring exceptional food and service.",,romantic,,,,"Here are top recommendations for a romantic date night in Philadelphia based on reviewer feedback:
+
+1. **Restaurant Ambra** | $$$$ | 5.0 stars on Yelp
+- **Address:** 705 S 4th St | **Categories:** Italian, Restaurants
+- **Occasion signal:** Has a 1.00 romantic score (from a Yelp attribute).
+- **Why it fits:** This spot offers an upscale, 12-seat tasting menu with knowledgeable, detail-oriented service that creates a cozy and memorable dining experience for two. Reviewers call it a *""very intimate setting, perfect for a date night""* and a *""12 seat, intimate, creative, comfortable, romantic hideaway, with upscale dining you just have to try.""*
+- **Things to keep in mind:** The menu consists of small prix-fixe plates, and one reviewer mentioned the staff seemed rushed at the very end of the meal when taking a group photo.
+
+2. **Harper's Garden** | $$ | 4.0 stars on Yelp
+- **Address:** 31 S 18th St | **Categories:** Wine Bars, Bars, American (New), Nightlife, Tapas/Small Plates, Cocktail Bars, Restaurants, Beer Gardens, Salad
+- **Occasion signal:** Has a 1.00 romantic score (from a Yelp attribute).
+- **Why it fits:** It combines candlelit ambiance, attentive service, and delicious farm-to-table small plates. A reviewer highlights that its *""Romantic actual lighting plus candle lighting and a cushy red bench helps set the mood""* and noted *""The service is on point with attentiveness and knowledge of the menu.""*
+- **Things to keep in mind:** One guest noted disruptive jackhammering noise from nearby construction during an afternoon visit.
+
+3. **Chicks Cafe & Wine Bar Inc** | $$ | 4.0 stars on Yelp
+- **Address:** 614 S 7th St | **Categories:** French, Wine Bars, Italian, Nightlife, American (New), Tapas Bars, Bars, Beer, Wine & Spirits, Food, Restaurants
+- **Occasion signal:** Has a 1.00 romantic score (from a Yelp attribute).
+- **Why it fits:** If you are looking for a more relaxed, cozy date night or evening nightcap, this spot features soft jazz, great drinks, and easy conversation. Reviewers describe it as a *""great place for a date or for just hanging out at the little bar""* where the *""atmosphere was perfect for a rainy Thursday evening.""*
+- **Things to keep in mind:** It is a more casual bar setting rather than a traditional fine-dining experience.",6,6
+Q02,occasion_only,What are some kid-friendly restaurants for a family dinner in Philadelphia?,Gemini,A family-friendly restaurant offering kid-friendly food and a welcoming atmosphere for a family dinner.,,kids,,,,"Here is the best match for a kid-friendly family dinner from your list:
+
+**The Dinner House** | $$ | 4.5 stars on Yelp
+* **Address:** 2706 E Allegheny Ave
+* **Categories:** Polish, Modern European, Caterers, Event Planning & Services
+* **Good for Kids:** Yes (score of 1.00 from Yelp attribute)
+
+**Why it fits:** 
+This neighborhood spot offers fresh, comforting homemade food in a clean environment suitable for a family meal. Reviewers highlight bringing their children here for dinner and feeling welcomed by the sweet service. 
+
+**Excerpts:** 
+* ""My husband and I stopped in with the kids for dinner yesterday.""
+* ""The restaurant itself is small but clean and very welcoming.""
+
+**Things to keep in mind:** 
+Be prepared for a potential wait when dining in, as service is handled by a small team. As one reviewer noted, ""The owner was also the waitress, busboy, cashier, and chef so arrive patient.""
+
+*(Note: The remaining candidate restaurants were left out because their review excerpts primarily focused on breakfast or adult pub dining, rather than providing evidence for a kid-friendly family dinner.)*",3,3
+Q03,occasion_only,Where can I go for dinner with a large group in Philadelphia?,Gemini,A spacious restaurant suitable for a large group dinner with lively atmosphere and accommodating service.,,groups,,,,"Here are the top restaurant recommendations for a large group dinner in Philadelphia based on your criteria and the provided reviews:
+
+1. **A's Place** | 3.5 stars on Yelp | price $$
+   Located at 3722 Main St (Categories: Lounges, Nightlife, American (New), Restaurants, Bars), this spot has a good for groups tag (Yelp attribute) and offers a great atmosphere with attentive, courteous staff who accommodate both main restaurant dining and private events. While its overall review sentiment is somewhat mixed (0.57), reviewers highlight it as a fun destination for gatherings. 
+   > ""It's a place where you go in a large group and have a big time.""
+
+2. **Saloon Restaurant** | 4.5 stars on Yelp | price $$$
+   Located at 750 S 7th St (Categories: Restaurants, Chinese, Italian), this classic establishment carries a good for groups tag (Yelp attribute) and provides impeccable service, live entertainment, and a warm atmosphere perfect for group outings.
+   > ""Our group of 6 went for dinner on a December Saturday evening. We loved it.""
+   > ""Our server was fun and happy to banter with our table.""
+
+*(Note: Other candidates were excluded because their excerpts specifically describe tight or small dining spaces—such as **The Latest Dish** and **M Restaurant**—or lacked specific review details supporting large group dining.)*",3,3
+Q04,occasion_only,Can you recommend a loud restaurant in Philadelphia where a noisy atmosphere is part of the experience?,Gemini,"A vibrant and energetic restaurant with a lively, bustling atmosphere where the noise adds to the exciting dining experience.",,loud,,,,"Here are the recommendations based on the provided reviews and details:
+
+1. **Time** | $$ | 4.0 stars on Yelp
+   * **Address:** 1315 Sansom St
+   * **Categories:** American (New), Bars, Nightlife, Cocktail Bars, Arts & Entertainment, Lounges, Event Planning & Services, Venues & Event Spaces, Restaurants, Music Venues
+   * **Why it fits:** Time offers multiple vibrant spaces, including a room with a ""loud and boisterous"" whiskey bar atmosphere as well as a high-energy upstairs area with a dance floor and live entertainment. 
+   * **Quotes:** 
+     * ""The room on your right upon entering reminds me of a classy sports/whiskey bar in its arrangement and ambiance (loud and boisterous, dark woods).""
+     * ""...the loud upstairs fulfills the role of club with a dance floor, huge crowds, and epileptic lighting.""
+   * **Mixed/Negative Comments:** A reviewer noted that service can be indifferent, pricing is slightly high, and the loud upstairs area is ""Best avoided unless you want to dance"".
+
+2. **The Post** | Price unknown | 4.0 stars on Yelp
+   * **Address:** 129 S 30th St
+   * **Categories:** Bars, Nightlife, Arts & Entertainment, Restaurants, Arcades, Beer Bar, Cocktail Bars, Burgers, Chicken Wings
+   * **Note:** It has a loud score of 0.79, which is a model prediction.
+   * **Why it fits:** It is an energetic University City venue featuring interactive table games and live musical acts that create a lively, engaging crowd atmosphere. 
+   * **Quotes:** 
+     * ""...featured a live guitarist/ singer and he was so energetic and open to requests... He really boosted the atmosphere!""
+   * **Mixed/Negative Comments:** A reviewer mentioned that the selection of activities isn't vast, noting ""games are limited"".
+
+*(Note: Passage Restaurant was excluded because its review explicitly describes it as ""not loud,"" LOVE Grille reviews focus on a quiet airport dining setting, and Clock Bar reviews only mention loudness in the context of rude staff).*",6,6
+Q05,occasion_only,Where can I take a big group that includes kids for dinner in Philadelphia?,Gemini,"A family-friendly restaurant with a welcoming atmosphere, spacious seating for big groups, and a menu that pleases both kids and adults.",,kids;groups,,,,"The review excerpts in our data do not have enough information to confirm restaurants with spacious seating for big groups for dinner, as most candidate reviews describe small or tiny places or note early closing times (for example, New Quality Restaurant closes at 2 pm, and others focus on breakfast and lunch). 
+
+However, one candidate mentions family dinner, though with notable space limitations:
+
+**The Dinner House**
+- **Yelp Rating:** 4.5 stars
+- **Price:** $$
+- **Address:** 2706 E Allegheny Ave
+- **Categories:** Restaurants, Polish, Modern European, Caterers, Event Planning & Services
+- **Occasion Scores:** good for kids (1.00 Yelp attribute), good for groups (1.00 Yelp attribute)
+- **Why it fits:** It is a welcoming neighborhood spot serving fresh, homemade Polish comfort food that appeals to families for dinner. 
+- **Quote:** *""My husband and I stopped in with the kids for dinner yesterday.""*
+- **Important Note/Drawback:** While it fits kids and dinner, the excerpts specifically note that *""The restaurant itself is small but clean and very welcoming""* and that *""The owner was also the waitress, busboy, cashier, and chef so arrive patient""*, which may make it challenging to comfortably seat and quickly serve a large group.",3,3
+Q06,free_text,Where can I get good handmade pasta in Philadelphia?,Gemini,Freshly made handmade pasta with authentic Italian flavors and perfectly cooked noodles in a cozy neighborhood setting.,italian,,,cuisine: italian,,"Here are the top recommendations for fresh, handmade pasta in Philadelphia based on your request and the provided reviews:
+
+1. **Core De Roma** ($$ | 4.0 stars on Yelp)
+   * **Address:** 214 South St
+   * **Categories:** Restaurants, Italian
+   * Core De Roma delivers an authentic, cozy neighborhood restaurant setting with nonna-style Italian cooking and fresh homemade pasta. It has a predicted occasion score for being good for groups.
+   * **Review excerpt:** A customer was *""pleasantly surprised to learn that their pasta is HOMEMADE""* and described the meal as *""as close to your Italian grandmother's cooking as you'll get""*.
+
+2. **Farina pasta and Noodle** (Price unknown | 4.5 stars on Yelp)
+   * **Address:** 132 South 17th St
+   * **Categories:** Italian, Pasta Shops, Noodles, Specialty Food, Restaurants, etc.
+   * Farina is a great fit for fresh handmade noodles cooked with excellent texture and flavorful classic sauces. It is predicted to be good for kids and good for groups.
+   * **Review excerpt:** *""Freshly made pasta, noodles, and sauce and it SHOWS! The papparadelle I had was amazing and cooked to a perfect al dente.""*
+   * **Note on mixed comments:** One reviewer mentioned the ambiance gives *""big BurgerFi vibes""*, wait times between ordering and getting food were a bit long, and the chicken add-on was *""just okay.""*
+
+3. **Superior Pasta Company** ($$ | 5.0 stars on Yelp)
+   * **Address:** 905 Christian St
+   * **Categories:** Specialty Food, Pasta Shops, Italian, Food, Restaurants, Caterers
+   * If you want to grab fresh handmade pasta to cook at home, this neighborhood Italian market store offers high-quality fresh-cut and specialty pastas alongside homemade sauces. It is predicted to be good for kids.
+   * **Review excerpt:** *""This is my one-stop shop for homemade pasta.""* Another reviewer shared that their fresh whole wheat spaghetti was *""OH MY HIGHER POWER delicious.""*",6,6
+Q07,free_text,Which Philadelphia restaurants have crispy fried chicken that reviewers really liked?,Gemini,Crispy fried chicken that reviewers rave about for its incredible crunch and juicy meat.,chicken shop,,,cuisine: chicken shop; rating: 4+ stars,,"Here are 3 top-rated Philadelphia restaurants known for their crispy, crunchy fried chicken and juicy meat based on customer reviews:
+
+1. **Crunchik'n**
+- **Yelp Rating:** 4.5 stars | **Price:** $
+- **Address:** 212 S 11th St
+- **Categories:** Chicken Shop, Restaurants, Korean
+- **Why it fits:** Reviewers love how Crunchik'n keeps its fried chicken exceptionally crunchy on the outside while maintaining juicy, flavorful meat on the inside. As one reviewer put it, ""The chicken was SUPER crispy and still very moist inside - it was phenomenal."" Another reviewer noted that the chicken breast is cut up before frying to ensure ""there is more crispy fried goodness on the outside and the inside is heated more evenly and rapidly so the moisture doesn't completely vanish"".
+- **Note:** A reviewer mentioned that the spice level on the ""super spicy"" sauce flavor was somewhat weak.
+
+2. **Andy's Chicken**
+- **Yelp Rating:** 4.0 stars | **Price:** $
+- **Address:** 2108 South St
+- **Categories:** Chicken Shop, Restaurants, Korean
+- **Why it fits:** This spot is praised for serving some of the crispies and tender fried chicken in town. Customers report an audible crunch with every bite, writing that ""The crunchiness of the coating and juicy tenderness of the inside was unbelievable"" and noting that even the chicken breast stays moist and tender.
+- **Note:** The dining area is very small with only two picnic tables, and reviewers warn that you may have to wait a long time for your order.
+
+3. **Love & Honey Fried Chicken**
+- **Yelp Rating:** 4.5 stars | **Price:** $$
+- **Address:** 1100 N Front St
+- **Categories:** Restaurants, Chicken Shop, Chicken Wings, Sandwiches, Comfort Food, American (Traditional), Soul Food
+- **Why it fits:** Love & Honey earns rave reviews for its fried-to-order chicken featuring a golden, extra-crunchy coating over juicy meat. A customer described the experience: ""...sink your teeth through that seasoned layer of crispiness down to the tender and juicy meat of the chicken.""
+- **Note:** While the chicken gets glowing reviews, one reviewer mentioned that the mac and cheese side was ""just ok.""",4,4
+Q08,free_text,Where can I grab lunch in Philadelphia if I only have a short break?,Gemini,Quick service lunch spots offering fast casual meals and efficient service for a quick break during the workday.,,,,,,"Here are the best options for a quick lunch break in Philadelphia based on the provided data:
+
+**Four Seasons Food Court** (4.0 stars on Yelp | $)
+Located at 1614 Chestnut St, this buffet and deli spot offers a wide variety of fast meal options, making it ideal when you need to grab food quickly during the workday. Reviewers highlight its speed and efficiency, calling it ""more of a fast take out buffet place"" and noting, ""It is usually pretty busy around lunch time but I've never waited more than 30 seconds in line - very efficient."" Note that reviewers mention the weekend selection is not as impressive because there is less business district foot traffic.
+
+**Oxford Restaurant Breakfast and Lunch** (4.5 stars on Yelp | $)
+Located at 5349 Oxford Ave, this local spot offers fast service for a quick meal break. Reviewers note the spot has ""Quick service"" and mention that ""Food was fast and fresh."" Be aware that this restaurant is cash-only and one reviewer noted the food is ""ok nothing to brag about.""
+
+*(Note: Other candidates were omitted because their reviews either highlighted slow service, long wait times, or unorganized operations that do not suit a short workday break.)*",4,4
+Q09,free_text,Which Philadelphia restaurants have patient staff who are helpful with food allergy questions?,Gemini,A restaurant with patient staff who are helpful and accommodating with food allergy questions and dietary restrictions.,,,,,,"Here are the top Philadelphia restaurants from your list that have helpful staff for food allergies and dietary restrictions:
+
+1. **Village Bar and Kitchen** | 4.5 stars on Yelp | Price: unknown  
+   **Categories:** Restaurants, Cocktail Bars, Nightlife, Salad, American (New), Bars, Wine Bars  
+   **Address:** 705 S 5th St  
+   This restaurant is an excellent choice for diners with serious allergies because the staff is knowledgeable about their in-house ingredients and eager to guide you safely through the menu. One reviewer shared that *""The staff were extremely helpful and prepared in helping me navigate the menu and understand what would be safe for me to eat given my serious allergies.""*  
+   *Note on mixed feedback:* While staff were praised for handling allergies, another diner noted a poor experience with a *""blatantly negligent server""* who made them wait 15 minutes for a menu.
+
+2. **Her Place** | 4.5 stars on Yelp | Price: unknown  
+   **Categories:** French, Restaurants, Italian, Supper Clubs  
+   **Address:** 1740 Sansom St  
+   The chef and friendly team communicate ahead of time to accommodate dietary needs and curate a welcoming experience. A reviewer noted that *""their communication was great!""* when planning ahead for dietary restrictions, adding that *""She was easily able to accommodate vegetarian needs, and everything offered was fresh.""*
+
+*(Other candidates on the list either rely on self-ordering tablets with no option to customize dishes, or have reviews mentioning staff who were rude or struggled to answer questions about the menu.)*",4,4
+Q10,free_text,Where can I get a filling dinner in Philadelphia without spending much?,Gemini,A filling dinner that offers generous portions and great value without costing much.,,,1,price: $,,"Here are three great options in Philadelphia for a filling meal on a budget, selected from your candidates:
+
+1. **Little Delicious** | price $ | 4.0 stars on Yelp
+Categories: Caribbean, Restaurants | Address: 4821 Woodland Ave
+This spot serves Caribbean platters with massive portion sizes at very reasonable prices, making it easy to get a satisfying meal without spending much. As one reviewer noted, ""This place gives you a ridiculous amount of food for the price,"" while another mentioned that ""A 'mini' platter is enough for any adult. The small feeds two."" 
+*Note on drawbacks:* Be prepared for a potential line during busy times, and keep in mind that most customers opt for takeout.
+
+2. **The Original Turkey** | price $ | 4.5 stars on Yelp
+Categories: Sandwiches, Restaurants, Specialty Food, Food, American (Traditional), Comfort Food | Address: 45 N 12th St
+Located in Reading Terminal Market, this vendor offers complete homestyle turkey platters with sides like mashed potatoes, stuffing, and gravy for under $12. One customer highlighted the generous portions, writing, ""Their servings are huge; enough that the aforementioned platter will make both me and my girlfriend rather full by the time we finish."" 
+*Note on drawbacks:* Selection is fairly limited, and finding an open table in the market can sometimes take longer than getting your food.
+
+3. **Pita Chip** | price $ | 4.5 stars on Yelp
+Categories: Vegetarian, Wraps, Middle Eastern, Restaurants, Mediterranean | Address: 3601 Market St
+Pita Chip provides custom Mediterranean rice bowls and wraps that are both budget-friendly and hearty. A reviewer described it as a great spot for a ""quick but healthy and filling"" meal, adding, ""The portion size was generous and the quality of food was amazing.""",5,4
+Q11,free_text,Can you recommend a Philadelphia brunch spot with reasonably priced meals and good pancakes?,Gemini,"A bustling brunch spot serving fluffy, delicious pancakes and reasonably priced breakfast classics in a welcoming atmosphere.",breakfast & brunch,,1;2,cuisine: breakfast & brunch; price: $ or $$,,"Here are top recommendations for a Philadelphia brunch spot with reasonably priced meals and delicious, fluffy pancakes based on the provided reviews:
+
+**Oxford Restaurant Breakfast and Lunch** | 4.5 stars on Yelp | Price: $
+* **Address:** 5349 Oxford Ave
+* **Categories:** Restaurants, Breakfast & Brunch
+* **Why it fits:** This budget-friendly neighborhood spot offers cheap, high-quality breakfast classics accompanied by warm and welcoming service. Reviewers specifically highlight the pancakes, calling them `""sooo fluffy and delicious""` and noting that the `""Pancakes are ON POINT!""` 
+* **Note:** It has predicted occasion tags for being good for kids and good for groups.
+
+**Rhythm and Brunch** | 4.0 stars on Yelp | Price: $$
+* **Address:** 6517 Elmwood Ave
+* **Categories:** Restaurants, American (New), Breakfast & Brunch
+* **Why it fits:** This spot is a great option if you are searching for flavorful specialty brunch items and outstanding pancakes with a `""soft fluffy inside.""` One reviewer went so far as to call them the `""BEST. PANCAKES. EVER.""`
+* **Mixed comment to consider:** A reviewer mentioned that the restaurant is `""a little cramped""` with limited table arrangements for groups larger than six. 
+
+*(Note: Other candidates were omitted because their review excerpts either lacked praise for pancakes or described them as merely mediocre.)*",5,5
+Q12,free_text,Where can we go for a quiet date night with good pasta in Philadelphia?,Gemini,"A quiet and intimate spot for a romantic date night featuring delicious, high-quality pasta dishes.",italian,romantic;quiet,,cuisine: italian,,"Here are the top restaurant recommendations in Philadelphia for a quiet, romantic date night with delicious pasta:
+
+1. **Ristorante Aroma** | 4.5 stars on Yelp | price $$$
+- **Address:** 1245 3rd St
+- **Categories:** Italian, Restaurants
+- **Why it fits:** This small, cozy BYOB spot is ideal for an intimate date night with outstanding pasta options. Note that its romantic score of 0.70 is a model prediction.
+- **Quote:** ""I enjoy coming here for intimate meals, date nights, with friends, and have even thrown a birthday party here."" Reviewers also highlight the ""Melt-in-your-mouth pasta in Gorgonzola sauce.""
+
+2. **Bistro Romano** | 4.0 stars on Yelp | price $$
+- **Address:** 120 Lombard St
+- **Categories:** Restaurants, Bars, Wine Bars, Mediterranean, Italian, Nightlife
+- **Why it fits:** It offers a dark, highly romantic ambiance—including a rustic downstairs dining area—along with fresh pasta dishes that are great for a date night.
+- **Quote:** ""The dining room was dark but romantic and the staff were very good."" Reviewers note that their pasta dishes ""had large portions and everything tasted so fresh and delish.""
+- **Note on reviews:** Some patrons mention mixed experiences with non-pasta entrees, noting that while the atmosphere and service are top-notch, ""food wasn't the greatest"" across every dish.
+
+3. **Dante & Luigi's** | 4.0 stars on Yelp | price $$
+- **Address:** 762 S 10th St
+- **Categories:** Italian, Restaurants
+- **Why it fits:** Located in a classic homey setting, it offers versatile seating for couples seeking an intimate meal with tasty pasta options like rigatoni alfredo.
+- **Quote:** ""I myself got the rigatoni alfredo, which was phenomenal.""
+- **Note on reviews:** Keep in mind that one reviewer noted ""it can get a little loud in the dining room,"" another wished the pasta was homemade, and their gluten-free penne was described as ""unappetizingly fell apart too easily.""",8,8
+Q13,free_text,Where can I take my kids in Philadelphia if we need high chairs and a kids’ menu?,keyword rules (ServerError),Where can I take my kids if we need high chairs and a kids’ menu?,,kids,,,,"Here is the restaurant from your options that mentions both high chairs and a kids’ menu:
+
+**Craft Hall** | 3.5 stars on Yelp | price $$
+Address: 901 N Delaware Ave
+Categories: Eatertainment, Arts & Entertainment, Brewpubs, American (Traditional), Bakeries, Breweries, Food, Restaurants
+
+**Why it fits:** Craft Hall is the only candidate whose excerpts explicitly confirm both a kids' menu and high chairs. It also has a ""good for kids"" score of 1.00 (from a Yelp attribute). However, note that reviewers share negative comments about the high chair setup near the play area: *""Babies in high chairs look absurd as they are so low compared to the adults and thus don't have any table surface for eating.""* On the food side, a reviewer noted, *""I should have just ordered off the kids menu which at least includes fries.""*
+
+***
+
+For the remaining candidate restaurants, the reviews in our data do not have enough information regarding high chairs or a kids' menu.",3,2
+Q14,free_text,"Where in Philadelphia can a large group get dinner, with vegetarian options for some of us?",Gemini,"A spacious restaurant offering delicious dinner options with a variety of great vegetarian dishes, perfect for accommodating a large party.",,groups,,,,"Based on the provided Yelp reviews, here is the top restaurant recommendation for a large group dinner with vegetarian options:
+
+**Horizons** | $$$ | 4.5 stars on Yelp
+* **Address:** 611 S 7th St
+* **Categories:** Vegetarian, Restaurants, Vegan
+* **Why it fits:** This upscale vegan restaurant offers a delicious plant-based menu that appeals to both vegetarians and non-vegetarians alike, making it ideal for mixed-diet groups. Reviewers highlight that it can comfortably host larger group dinners in their upstairs space. 
+* **Quotes:** 
+  * ""We arrived with a pretty large group (8) and while we had to wait a bit for our reservation, they gave us a great table in the center of the upstairs back room.""
+  * ""Between the group we ordered almost every item on the menu, and they were ALL delicious... no meat was missed!""
+* **Mixed/Negative Comments:** Note that reviewers mentioned the restaurant is ""a little pricey,"" you may ""have to wait a bit"" even with a reservation, and the ""wait staff was SLOW.""
+
+*(Note: Other candidates were excluded because their reviews either noted small dining spaces unsuitable for large parties, lacked dinner options, or did not provide sufficient information about accommodating large groups).*",5,4
+Q15,free_text,Which Philadelphia restaurants serve spicy dumplings that reviewers recommend?,Gemini,Spicy dumplings that are heavily recommended by reviewers for their fiery flavor and delicious filling.,,,,,,"Based on the provided Yelp reviews, only one candidate restaurant serves recommended spicy dumplings, though reviewers note the heat level is more moderate than fiery:
+
+**Szechuan Tasty House** | $$ | 3.5 stars on Yelp
+Address: 902 Arch St | Categories: Restaurants, Chinese
+
+This restaurant offers pork dumplings served in a garlicky spicy sauce, which reviewers highlight as a solid starter and a better choice than their standard steamed dumplings. However, keep in mind that reviewers describe the dish as having a ""medium-spicy sauce"" rather than an intensely fiery flavor, and one reviewer felt they were ""not as spicy or flavorful as other reviewers seemed to think.""
+
+Review quotes:
+- ""Warm pork dumplings, not too hard, not too soft, served with a dark medium-spicy sauce.""
+- ""...the spicy dumplings are differently shaped and a better option.""
+
+*(Note: Other candidates were excluded because their reviews either explicitly state their spicy dumpling options are ""not really spicy"" or do not mention spicy dumplings at all.)*",4,4

@@ -12,6 +12,7 @@ Yelp JSON/
 # Tagged review chunks: chunks.csv (< 100 MB) is tracked; the sample, embeddings and indexes stay local
 project/data/chunks/chunks_sample_500.csv
 project/data/chunks/retrieval_index/
+project/data/chunks/chatbot_index/
 project/data/chunks/models/
 __MACOSX/
 

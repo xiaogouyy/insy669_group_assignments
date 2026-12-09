@@ -1,0 +1,41 @@
+query_id,rank,business_id,name,average_probability
+Q01,1,oZzN706lKoL4faaTK739xA,Restaurant Ambra,0.9221
+Q01,2,-lVEVi3vtQ8_L9kKT0bBwQ,Le Chéri,0.9199
+Q01,3,vpNJJNVgVmf2u1lfdFh81w,Matyson,0.9163
+Q01,4,L4kfcADLCU4T33i7Z0CkuA,Bistro Romano,0.9134
+Q01,5,R9kExKCPOnCD8vVY_7Edlg,The Pickled Heron,0.9128
+Q02,1,Mz0i5rnXaUQd1dJ5_OfOKQ,Bubbakoos Burritos,0.9992
+Q02,2,EHI7zAt0wuI6mVuoXnrBRw,Oxford Restaurant Breakfast and Lunch,0.999
+Q02,3,NBlB85ch_WCxYJ4fPWHxJA,MexiCali,0.9989
+Q02,4,gKzFir7-U5_sgvCymGPGYw,Frank's Pizza,0.9987
+Q02,5,WOOcxuvrZVBIi42xIY1EzA,Mt Airy Breakfast & Lunch,0.9987
+Q03,1,GROg6x3Lf-Tp3TgiTtYsoA,Dave & Buster's,0.954
+Q03,2,HS5CfzQ_gOJHgqwtv9rvNQ,Ladder 15,0.954
+Q03,3,e4iAF4nM2I5CUulBm4OrSQ,Bernie's Restaurant & Bar - University City,0.9506
+Q03,4,mfBbcBaOo7KZsJ5JZBSeZg,Hops Brewerytown,0.9465
+Q03,5,y3LlrItb8nrzMYYiqQee3g,Ashburner Inn,0.9457
+Q04,1,4zEqYybRD1FQssLGaJnNZA,The Blockley,0.9458
+Q04,2,NV8fdSx1BHtwP1mC2eedSQ,B-Side Complex,0.9347
+Q04,3,m5ne44a3Vu7-zILKGxc4SQ,Mad River Manayunk,0.9341
+Q04,4,XLLy-geeVwPF-awhMG8kGQ,Mad River,0.9296
+Q04,5,OiE-MRsu_E5O54crdNGZ1g,Voltage Lounge,0.9295
+Q05,1,GROg6x3Lf-Tp3TgiTtYsoA,Dave & Buster's,0.9614
+Q05,2,fG6Wg3yrjY5Wm7UL00y3fw,Applebee's Grill + Bar,0.9523
+Q05,3,V8we7-uCa-SouadZmZ9Ieg,The Cheesecake Factory,0.9508
+Q05,4,Tz10h4z2J6j2V9gD2fgGKA,La Casa Di Lucias,0.9508
+Q05,5,4Do_B7sfhfsn4TQV1h0psg,Canton 11,0.9506
+Q12,1,oZzN706lKoL4faaTK739xA,Restaurant Ambra,0.9221
+Q12,2,-lVEVi3vtQ8_L9kKT0bBwQ,Le Chéri,0.9199
+Q12,3,vpNJJNVgVmf2u1lfdFh81w,Matyson,0.9163
+Q12,4,L4kfcADLCU4T33i7Z0CkuA,Bistro Romano,0.9134
+Q12,5,R9kExKCPOnCD8vVY_7Edlg,The Pickled Heron,0.9128
+Q13,1,Mz0i5rnXaUQd1dJ5_OfOKQ,Bubbakoos Burritos,0.9992
+Q13,2,EHI7zAt0wuI6mVuoXnrBRw,Oxford Restaurant Breakfast and Lunch,0.999
+Q13,3,NBlB85ch_WCxYJ4fPWHxJA,MexiCali,0.9989
+Q13,4,gKzFir7-U5_sgvCymGPGYw,Frank's Pizza,0.9987
+Q13,5,WOOcxuvrZVBIi42xIY1EzA,Mt Airy Breakfast & Lunch,0.9987
+Q14,1,GROg6x3Lf-Tp3TgiTtYsoA,Dave & Buster's,0.954
+Q14,2,HS5CfzQ_gOJHgqwtv9rvNQ,Ladder 15,0.954
+Q14,3,e4iAF4nM2I5CUulBm4OrSQ,Bernie's Restaurant & Bar - University City,0.9506
+Q14,4,mfBbcBaOo7KZsJ5JZBSeZg,Hops Brewerytown,0.9465
+Q14,5,y3LlrItb8nrzMYYiqQee3g,Ashburner Inn,0.9457
